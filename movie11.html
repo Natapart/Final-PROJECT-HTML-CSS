@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>The Truman Show</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+body {
+    background: #0d0d0d;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.banner {
+    height: 400px;
+    background: url('https://www.apple.com/tv-pr/shows-and-films/f/f1/images/show-home-graphic-header/key-art-03/4x1/Apple_TV_F1_key_art_graphic_header_4_1_show_home.jpg.large_2x.jpg') center/cover;
+    position: relative;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.banner::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.6), #0d0d0d);
+    top: 0;
+    left: 0;
+}
+
+.banner-content {
+    position: relative;
+    z-index: 2;
+    top: 50%;
+    transform: translateY(-50%);
+    padding-left: 60px;
+}
+
+.back-arrow {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 3;
+    font-size: 22px;
+    color: white;
+    text-decoration: none;
+    padding: 10px 14px;
+    border-radius: 50%;
+    backdrop-filter: blur(10px);
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    transition: all 0.3s ease;
+}
+
+.back-arrow:hover {
+    background: red;
+    transform: scale(1.1);
+    box-shadow: 0 0 15px red;
+}
+
+.movie-box {
+    margin-top: 50px;
+}
+
+.video-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+iframe {
+    width: 80%;
+    height: 450px;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(255,0,0,0.4);
+}
+
+h3, h4, h5 {
+    margin-top: 20px;
+}
+
+p {
+    color: #ccc;
+}
+
+.movie-box {
+    margin-top: 60px;
+}
+
+.movie-box p {
+    line-height: 1.8;
+    color: #ccc;
+}
+
+.movie-box h3 {
+    margin-bottom: 15px;
+}
+
+.content-center {
+    max-width: 800px;
+    margin: 0 auto;
+    margin-top: 40px;
+    padding: 20px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+}
+
+body {
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.banner-content h1 {
+    background: linear-gradient(90deg, #fff, #ff4d4d);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+</style>
+</head>
+
+<body>
+
+<div class="banner">
+    <a href="movie.html" class="back-arrow">
+        <i class="bi bi-arrow-left"></i>
+    </a>
+
+<div class="banner-content">
+<h1>F1® The Movie</h1>
+<p>F1</p>
+</div>
+</div>
+
+<div class="container movie-box">
+
+<div class="video-wrapper">
+<iframe src="https://www.youtube.com/embed/8yh9BPUBbbQ" allowfullscreen></iframe>
+</div>
+
+<div class="row mt-4">
+    <div class="col-12">
+    <div class="content-center">
+
+        <h3>เรื่องย่อ</h3>
+        <p>
+        เรื่องราวของอดีตนักแข่ง Formula 1 ที่กลับเข้าสู่วงการอีกครั้งเพื่อช่วยทีมแข่งที่กำลังตกต่ำ พร้อมกับฝึกนักขับรุ่นใหม่ให้ก้าวขึ้นมาเป็นดาวเด่น
+        หนังเน้นทั้งการแข่งขันสุดมัน ความเร็วระดับโลก และความสัมพันธ์ระหว่างรุ่นพี่–รุ่นน้องในสนามแข่ง</p>
+        <p><b>ประเภท:</b> Action, Sport, Drama</p>
+        <p><b>ความยาว:</b> 155 นาที</p>
+
+        <h3>นักแสดง</h4>
+        <p>Brad Pitt</p>
+        <p>Damson Idris</p>
+        <p>Kerry Condon</p>
+        <p>Javier Bardem</p>
+
+        <h3>ผู้กำกับ</h3>
+        <p>Joseph Kosinski</p>
+
+</div>
+</div>
+
+</div>
+
+</body>
+</html>

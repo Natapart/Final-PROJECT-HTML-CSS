@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>The Truman Show</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+body {
+    background: #0d0d0d;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.banner {
+    height: 400px;
+    background: url('https://platform.vox.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/9719849/cococover.jpg?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400') center/cover;
+    position: relative;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.banner::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.6), #0d0d0d);
+    top: 0;
+    left: 0;
+}
+
+.banner-content {
+    position: relative;
+    z-index: 2;
+    top: 50%;
+    transform: translateY(-50%);
+    padding-left: 60px;
+}
+
+.back-arrow {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 3;
+    font-size: 22px;
+    color: white;
+    text-decoration: none;
+    padding: 10px 14px;
+    border-radius: 50%;
+    backdrop-filter: blur(10px);
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    transition: all 0.3s ease;
+}
+
+.back-arrow:hover {
+    background: red;
+    transform: scale(1.1);
+    box-shadow: 0 0 15px red;
+}
+
+.movie-box {
+    margin-top: 50px;
+}
+
+.video-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+iframe {
+    width: 80%;
+    height: 450px;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(255,0,0,0.4);
+}
+
+h3, h4, h5 {
+    margin-top: 20px;
+}
+
+p {
+    color: #ccc;
+}
+
+.movie-box {
+    margin-top: 60px;
+}
+
+.movie-box p {
+    line-height: 1.8;
+    color: #ccc;
+}
+
+.movie-box h3 {
+    margin-bottom: 15px;
+}
+
+.content-center {
+    max-width: 800px;
+    margin: 0 auto;
+    margin-top: 40px;
+    padding: 20px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+}
+
+body {
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.banner-content h1 {
+    background: linear-gradient(90deg, #fff, #ff4d4d);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+</style>
+</head>
+
+<body>
+
+<div class="banner">
+    <a href="movie.html" class="back-arrow">
+        <i class="bi bi-arrow-left"></i>
+    </a>
+
+<div class="banner-content">
+<h1>Coco</h1>
+<p> วันอลวน วิญญาณอลเวง</p>
+</div>
+</div>
+
+<div class="container movie-box">
+
+<div class="video-wrapper">
+<iframe src="https://www.youtube.com/embed/Rvr68u6k5sI" allowfullscreen></iframe>
+</div>
+
+<div class="row mt-4">
+    <div class="col-12">
+    <div class="content-center">
+
+        <h3>เรื่องย่อ</h3>
+        <p>
+        Miguel เด็กชายที่หลงใหลในเสียงดนตรี แต่ครอบครัวของเขากลับ “ห้ามดนตรีโดยเด็ดขาด”
+        ในวันเทศกาล Día de los Muertos เขาเผลอเข้าไปใน “ดินแดนแห่งคนตาย” และได้พบกับ Héctor ชายลึกลับที่ช่วยเขาออกตามหาความจริงเกี่ยวกับครอบครัว
+        การผจญภัยครั้งนี้ทำให้ Miguel ได้เรียนรู้คุณค่าของ “ครอบครัว ความทรงจำ และตัวตน”</p>
+        
+
+        <p><b>ประเภท:</b> Animation, Adventure, Drama</p>
+        <p><b>ความยาว:</b> 105 นาที</p>
+
+        <h3>นักแสดง</h4>
+        <p>Anthony Gonzalez พากย์ Miguel</p>
+        <p>Gael García Bernal พากย์ Héctor</p>
+        <p>Benjamin Bratt พากย์ Ernesto de la Cruz</p>
+        <p>Alanna Ubach พากย์ Mamá Imelda</p>
+
+        <h3>ผู้กำกับ</h3>
+        <p>Lee Unkrich</p>
+        <p>Adrian Molina</p>
+
+</div>
+</div>
+
+</div>
+
+</body>
+</html>
